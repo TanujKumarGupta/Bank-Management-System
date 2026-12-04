@@ -1,0 +1,15 @@
+# Ignore compiled executables
+*.exe
+
+# Ignore dynamic libraries
+*.dll
+
+# Ignore VS Code specific settings 
+.vscode/
+
+# Ignore object files
+*.o
+*.obj
+
+#Ignore configuration files
+*.env
